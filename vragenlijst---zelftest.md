@@ -2,11 +2,11 @@
 
 | Vraag | Punten |
 |--------|--------|
-| Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten | 3 | 
+| Ik begrijp het verschil tussen [client-side JavaScript](https://github.com/julesbruins/proof-of-concept/blob/99efc34ef617257e6a082f5394d20e5b1014703b/views/dashboard.liquid#L227-L280) en server-side JavaScript en wanneer ik welke het handigst in kan zetten | 3 | 
 | Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen | 2 | 
-| Ik kan GET en POST routes aanmaken en request parameters gebruiken | 3 | 
-| Ik kan server-side JSON data fetchen uit een REST API | 3 | 
-| Ik kan data uit een REST API filteren of sorteren | 3 | 
+| Ik kan [GET](https://github.com/julesbruins/proof-of-concept/blob/99efc34ef617257e6a082f5394d20e5b1014703b/server.js#L23-L36) en [POST](https://github.com/julesbruins/proof-of-concept/blob/99efc34ef617257e6a082f5394d20e5b1014703b/server.js#L76-L94) routes aanmaken en request parameters gebruiken | 3 | 
+| Ik kan server-side JSON [data fetchen](https://github.com/julesbruins/proof-of-concept/blob/99efc34ef617257e6a082f5394d20e5b1014703b/server.js#L78) uit een REST API | 3 | 
+| Ik kan data uit een REST API [filteren of sorteren](https://github.com/julesbruins/proof-of-concept/blob/99efc34ef617257e6a082f5394d20e5b1014703b/server.js#L28) | 3 | 
 | Ik snap wat het async keyword doet in JavaScript code | 2 | 
 | Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON | 0 | 
 | Ik kan met een client-side fetch een werkend formulier verrijken | 2 | 
